@@ -1,0 +1,49 @@
+ /* ─── TESTIMONIOS ─── */
+  .testimonios-bg { background: var(--crema); }
+
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .testi-card {
+    background: white;
+    border-radius: 20px;
+    padding: 1.75rem;
+    position: relative;
+  }
+  .testi-quote {
+    font-size: 3rem;
+    font-family: var(--display);
+    color: var(--rosa);
+    line-height: 0.5;
+    margin-bottom: 1rem;
+  }
+  .testi-text {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: #4a5568;
+    margin-bottom: 1.25rem;
+    font-style: italic;
+  }
+  .testi-author {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .testi-avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: var(--crema-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--azul);
+    flex-shrink: 0;
+  }
+  .testi-name { font-weight: 600; font-size: 0.85rem; color: var(--azul); }
+  .testi-stars { color: #f5a623; font-size: 0.75rem; margin-top: 2px; }

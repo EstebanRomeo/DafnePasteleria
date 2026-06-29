@@ -1,0 +1,45 @@
+/* ─── CÓMO PEDIR ─── */
+  .pedido-bg { background: white; }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    position: relative;
+  }
+  .steps-grid::before {
+    content: '';
+    position: absolute;
+    top: 40px;
+    left: calc(12.5% + 20px);
+    right: calc(12.5% + 20px);
+    height: 2px;
+    background: repeating-linear-gradient(90deg, var(--azul) 0, var(--azul) 8px, transparent 8px, transparent 16px);
+    opacity: 0.2;
+  }
+
+  .step-item { text-align: center; position: relative; }
+
+  .step-num {
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    background: var(--crema);
+    border: 3px solid var(--azul);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--display);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--azul);
+    margin: 0 auto 1.25rem;
+  }
+  .step-item h3 {
+    font-family: var(--display);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--azul);
+    margin-bottom: 0.5rem;
+  }
+  .step-item p { font-size: 0.85rem; color: #666; line-height: 1.6; }
+  .step-icon { font-size: 1.8rem; }

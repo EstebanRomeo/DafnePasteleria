@@ -1,0 +1,109 @@
+  /* ─── HISTORIA ─── */
+  .historia-bg { background: white; }
+
+  .historia-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+
+  .historia-img-wrap {
+    position: relative;
+  }
+
+  .historia-img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    border-radius: 30px 30px 80px 30px;
+    display: block;
+  }
+
+  .historia-img-ph {
+    width: 100%;
+    aspect-ratio: 3/4;
+    background: var(--crema);
+    border-radius: 30px 30px 80px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    border: 2px dashed rgba(30,42,120,0.12);
+  }
+  .historia-img-ph .ph-icon { font-size: 4rem; opacity: 0.3; }
+  .historia-img-ph p { font-size: 0.85rem; color: #999; text-align: center; max-width: 180px; line-height: 1.5; }
+
+  .historia-pill {
+    position: absolute;
+    bottom: -1rem;
+    left: -1rem;
+    background: var(--azul);
+    color: white;
+    border-radius: 16px;
+    padding: 1rem 1.25rem;
+    font-family: var(--display);
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+  .historia-pill span {
+    display: block;
+    font-family: var(--body);
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    opacity: 0.75;
+    margin-top: 2px;
+  }
+
+  .historia-content h2 {
+    font-family: var(--display);
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    font-weight: 600;
+    color: var(--azul);
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+  }
+  .historia-content h2 em { font-style: italic; font-weight: 300; color: #6b7cc7; }
+
+  .historia-content p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #4a5568;
+    margin-bottom: 1.25rem;
+  }
+
+  .timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 2.5rem;
+  }
+  .timeline-item {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  .timeline-dot {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--crema);
+    border: 2px solid var(--azul);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .timeline-text strong {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--azul);
+    margin-bottom: 2px;
+  }
+  .timeline-text p { font-size: 0.85rem; color: #666; margin: 0; line-height: 1.5; }

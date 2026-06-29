@@ -1,0 +1,114 @@
+  /* ─── PRODUCTOS ─── */
+  .productos-bg { background: var(--crema); }
+
+  .cat-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+  }
+  .cat-tab {
+    padding: 0.6rem 1.5rem;
+    border-radius: 50px;
+    border: 2px solid transparent;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: white;
+    color: #666;
+    letter-spacing: 0.03em;
+  }
+  .cat-tab.active, .cat-tab:hover {
+    background: var(--azul);
+    color: white;
+    border-color: var(--azul);
+  }
+
+  .productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+
+  .product-card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+  }
+  .product-card:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(30,42,120,0.12); }
+
+ .product-img-wrap {
+  width: 100%;
+  aspect-ratio: 1.3; 
+  overflow: hidden;  
+  background: var(--crema-dark); 
+}
+
+.product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Esto hace que la foto se adapte perfecto al cuadro */
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.04);
+}
+
+  .product-body { padding: 1.5rem; }
+  .product-tag {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #6b7cc7;
+    margin-bottom: 0.4rem;
+  }
+  .product-name {
+    font-family: var(--display);
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--azul);
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+  }
+  .product-desc {
+    font-size: 0.875rem;
+    line-height: 1.65;
+    color: #666;
+    margin-bottom: 1.25rem;
+  }
+  .product-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--crema);
+    color: var(--azul);
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.6rem 1.2rem;
+    border-radius: 50px;
+    letter-spacing: 0.04em;
+    border: 2px solid rgba(30,42,120,0.15);
+    transition: all 0.2s;
+  }
+  .product-cta:hover { background: var(--azul); color: white; border-color: var(--azul); }
+
+  .badge-featured {
+    position: absolute;
+    top: 1rem; right: 1rem;
+    background: var(--azul);
+    color: white;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.35rem 0.75rem;
+    border-radius: 50px;
+  }
