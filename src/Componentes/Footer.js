@@ -52,7 +52,7 @@ export default function Footer() {
 
       <div class="footer-bottom">
         <span>© 2025 Dafne Pastelería. Hecho con amor desde Río Cuarto.</span>
-        <span>Powered by <img src={strategy} className='imgStrategy'></img></span>
+        <span>Powered by <img src={strategy} className='imgStrategy' alt='Logo Strategy'></img></span>
       </div>
     </footer>
   );
